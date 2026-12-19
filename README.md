@@ -46,3 +46,9 @@ Hey! I'm Nayab, a Software Engineering student who loves exploring technology, l
 ⭐ Thanks for visiting my profile!
 
 **Always learning. Always building.**
+## 🔗 Links
+
+- 📧 [Contact Me](mailto:nayababbas422@gmail.com)
+- 📸 [Instagram](https://www.instagram.com/cin._n84b29/)
+
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/cin._n84b29/)
